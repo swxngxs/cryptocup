@@ -1,0 +1,46 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #eaeaea;
+  font-family: 'Arial', sans-serif;
+  display: flex; justify-content: center; align-items: center;
+  height: 100vh;
+}
+.container {
+  text-align: center; max-width: 360px; width: 100%;
+}
+h1 { margin-bottom: 8px; font-size: 1.8em; color: #f9ca24; }
+.tagline { margin-bottom: 20px; font-size: 1em; color: #ffffffbb; }
+.balance { margin-bottom: 20px; font-size: 1.2em; }
+.cups {
+  display: flex; justify-content: space-between; margin-bottom: 20px;
+}
+.cup {
+  width: 80px; height: 80px;
+  background: #333;
+  border-radius: 0 0 40px 40px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+.cup.open { transform: translateY(-30px) rotateX(75deg); }
+.ball {
+  width: 30px; height: 30px;
+  background: #f0932b;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 10px;
+  left: calc(50% - 15px);
+  display: none;
+}
+.cup.open .ball { display: block; }
+
+#playBtn, #depositBtn {
+  display: inline-block; margin: 5px; padding: 10px 20px;
+  background: #f0932b; color: #1b262c; text-decoration: none;
+  border: none; border-radius: 5px; font-weight: bold;
+  cursor: pointer; transition: background 0.3s;
+}
+#playBtn:hover, #depositBtn:hover { background: #f6e58d; }
+.message { margin-top: 15px; min-height: 1.2em; font-size: 1em; }
